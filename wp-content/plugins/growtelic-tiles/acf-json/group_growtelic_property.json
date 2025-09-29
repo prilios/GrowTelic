@@ -1,0 +1,353 @@
+{
+    "key": "group_growtelic_property",
+    "title": "Property",
+    "fields": [
+        {
+            "key": "field_brand_tab",
+            "label": "Branding",
+            "name": "",
+            "type": "tab"
+        },
+        {
+            "key": "field_brand_name",
+            "label": "Brand Name",
+            "name": "brand_name",
+            "type": "text"
+        },
+        {
+            "key": "field_brand_logo",
+            "label": "Brand Logo",
+            "name": "brand_logo",
+            "type": "image",
+            "return_format": "url"
+        },
+        {
+            "key": "field_brand_primary_color",
+            "label": "Primary Color",
+            "name": "brand_primary_color",
+            "type": "color_picker"
+        },
+        {
+            "key": "field_basics_tab",
+            "label": "Basics",
+            "name": "",
+            "type": "tab"
+        },
+        {
+            "key": "field_checkin_time",
+            "label": "Check-in Time",
+            "name": "checkin_time",
+            "type": "time_picker"
+        },
+        {
+            "key": "field_checkout_time",
+            "label": "Check-out Time",
+            "name": "checkout_time",
+            "type": "time_picker"
+        },
+        {
+            "key": "field_wifi_ssid",
+            "label": "Wi-Fi SSID",
+            "name": "wifi_ssid",
+            "type": "text"
+        },
+        {
+            "key": "field_wifi_password",
+            "label": "Wi-Fi Password",
+            "name": "wifi_password",
+            "type": "text"
+        },
+        {
+            "key": "field_breakfast_hours",
+            "label": "Breakfast Hours",
+            "name": "breakfast_hours",
+            "type": "text"
+        },
+        {
+            "key": "field_breakfast_menu_pdf_url",
+            "label": "Breakfast Menu PDF",
+            "name": "breakfast_menu_pdf_url",
+            "type": "url"
+        },
+        {
+            "key": "field_content_tab",
+            "label": "Content Links",
+            "name": "",
+            "type": "tab"
+        },
+        {
+            "key": "field_policies_url",
+            "label": "Policies URL",
+            "name": "policies_url",
+            "type": "url"
+        },
+        {
+            "key": "field_menu_pdf_url",
+            "label": "Menu PDF URL",
+            "name": "menu_pdf_url",
+            "type": "url"
+        },
+        {
+            "key": "field_map_tab",
+            "label": "Map & Weather",
+            "name": "",
+            "type": "tab"
+        },
+        {
+            "key": "field_lat",
+            "label": "Latitude",
+            "name": "lat",
+            "type": "number",
+            "step": "0.000001"
+        },
+        {
+            "key": "field_lng",
+            "label": "Longitude",
+            "name": "lng",
+            "type": "number",
+            "step": "0.000001"
+        },
+        {
+            "key": "field_map_zoom",
+            "label": "Map Zoom",
+            "name": "map_zoom",
+            "type": "number",
+            "default_value": 14
+        },
+        {
+            "key": "field_poi_json_url",
+            "label": "POI JSON URL",
+            "name": "poi_json_url",
+            "type": "url"
+        },
+        {
+            "key": "field_weather_city",
+            "label": "Weather City",
+            "name": "weather_city",
+            "type": "text"
+        },
+        {
+            "key": "field_contact_tab",
+            "label": "Contact",
+            "name": "",
+            "type": "tab"
+        },
+        {
+            "key": "field_contact_phone",
+            "label": "Phone",
+            "name": "contact_phone",
+            "type": "text"
+        },
+        {
+            "key": "field_contact_whatsapp",
+            "label": "WhatsApp URL",
+            "name": "contact_whatsapp_url",
+            "type": "url"
+        },
+        {
+            "key": "field_contact_email",
+            "label": "Email",
+            "name": "contact_email",
+            "type": "email"
+        },
+        {
+            "key": "field_contact_address",
+            "label": "Address",
+            "name": "contact_address",
+            "type": "textarea"
+        },
+        {
+            "key": "field_tiles_tab",
+            "label": "Tiles",
+            "name": "",
+            "type": "tab"
+        },
+        {
+            "key": "field_tiles",
+            "label": "Tiles",
+            "name": "tiles",
+            "type": "repeater",
+            "layout": "row",
+            "collapsed": "field_tile_title_en",
+            "button_label": "Add Tile",
+            "sub_fields": [
+                {
+                    "key": "field_tile_type",
+                    "label": "Tile Type",
+                    "name": "tile_type",
+                    "type": "select",
+                    "choices": {
+                        "checkin": "Check-in / Check-out",
+                        "policies": "Policies",
+                        "breakfast": "Breakfast",
+                        "wifi": "Wi-Fi",
+                        "menu": "Menu / Room Service",
+                        "map": "Map",
+                        "weather": "Weather",
+                        "contact": "Contact",
+                        "faq": "FAQ / House Rules",
+                        "upsells": "Upsells"
+                    }
+                },
+                {
+                    "key": "field_tile_enabled",
+                    "label": "Enabled",
+                    "name": "enabled",
+                    "type": "true_false",
+                    "ui": 1,
+                    "default_value": 1
+                },
+                {
+                    "key": "field_tile_order",
+                    "label": "Order",
+                    "name": "order",
+                    "type": "number",
+                    "default_value": 0
+                },
+                {
+                    "key": "field_tile_title_el",
+                    "label": "Title (EL)",
+                    "name": "title_el",
+                    "type": "text"
+                },
+                {
+                    "key": "field_tile_title_en",
+                    "label": "Title (EN)",
+                    "name": "title_en",
+                    "type": "text"
+                },
+                {
+                    "key": "field_tile_body_el",
+                    "label": "Body (EL)",
+                    "name": "body_el",
+                    "type": "wysiwyg"
+                },
+                {
+                    "key": "field_tile_body_en",
+                    "label": "Body (EN)",
+                    "name": "body_en",
+                    "type": "wysiwyg"
+                }
+            ]
+        },
+        {
+            "key": "field_faq_tab",
+            "label": "FAQ",
+            "name": "",
+            "type": "tab"
+        },
+        {
+            "key": "field_faq_items",
+            "label": "FAQ Items",
+            "name": "faq_items",
+            "type": "repeater",
+            "button_label": "Add FAQ",
+            "layout": "row",
+            "sub_fields": [
+                {
+                    "key": "field_faq_q_el",
+                    "label": "Question (EL)",
+                    "name": "q_el",
+                    "type": "text"
+                },
+                {
+                    "key": "field_faq_q_en",
+                    "label": "Question (EN)",
+                    "name": "q_en",
+                    "type": "text"
+                },
+                {
+                    "key": "field_faq_a_el",
+                    "label": "Answer (EL)",
+                    "name": "a_el",
+                    "type": "wysiwyg"
+                },
+                {
+                    "key": "field_faq_a_en",
+                    "label": "Answer (EN)",
+                    "name": "a_en",
+                    "type": "wysiwyg"
+                }
+            ]
+        },
+        {
+            "key": "field_upsells_tab",
+            "label": "Upsells",
+            "name": "",
+            "type": "tab"
+        },
+        {
+            "key": "field_upsells",
+            "label": "Upsells",
+            "name": "upsells",
+            "type": "repeater",
+            "layout": "row",
+            "button_label": "Add Upsell",
+            "sub_fields": [
+                {
+                    "key": "field_upsell_id",
+                    "label": "ID",
+                    "name": "id",
+                    "type": "text"
+                },
+                {
+                    "key": "field_upsell_title_el",
+                    "label": "Title (EL)",
+                    "name": "title_el",
+                    "type": "text"
+                },
+                {
+                    "key": "field_upsell_title_en",
+                    "label": "Title (EN)",
+                    "name": "title_en",
+                    "type": "text"
+                },
+                {
+                    "key": "field_upsell_price_el",
+                    "label": "Price Text (EL)",
+                    "name": "price_text_el",
+                    "type": "text"
+                },
+                {
+                    "key": "field_upsell_price_en",
+                    "label": "Price Text (EN)",
+                    "name": "price_text_en",
+                    "type": "text"
+                },
+                {
+                    "key": "field_upsell_request_url",
+                    "label": "Request URL",
+                    "name": "request_url",
+                    "type": "url"
+                }
+            ]
+        },
+        {
+            "key": "field_permissions_tab",
+            "label": "Permissions",
+            "name": "",
+            "type": "tab"
+        },
+        {
+            "key": "field_property_editor_user",
+            "label": "Property Editor",
+            "name": "property_editor_user",
+            "type": "user",
+            "role": ["property_editor"],
+            "return_format": "array"
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "post_type",
+                "operator": "==",
+                "value": "property"
+            }
+        ]
+    ],
+    "position": "acf_after_title",
+    "style": "default",
+    "menu_order": 0,
+    "active": true
+}
